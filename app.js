@@ -1,4 +1,4 @@
-// ========== PARTICLES ==========
+ï»¿// ========== PARTICLES ==========
 function createParticles() {
   const container = document.getElementById('particles');
   if (!container) return;
@@ -291,7 +291,7 @@ function initBookingForm() {
     };
 
     try {
-      const res  = await fetch(${BACKEND_URL}/api/booking, {
+      const res  = await fetch(`${BACKEND_URL}/api/booking`, {
         method:  'POST',
         headers: { 'Content-Type': 'application/json' },
         body:    JSON.stringify(payload),
@@ -308,8 +308,8 @@ function initBookingForm() {
         alert('? Booking failed: ' + (data.error || 'Unknown error'));
       }
     } catch (err) {
-      // Server not running — show simulated success for demo
-      console.warn('Backend not reachable — showing demo mode:', err.message);
+      // Server not running â€” show simulated success for demo
+      console.warn('Backend not reachable â€” showing demo mode:', err.message);
       const fakeId = 'ECO-' + Date.now().toString().slice(-6);
       showSuccessModal(fakeId, payload);
       form.reset();
