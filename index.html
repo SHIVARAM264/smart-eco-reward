@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoReward – Smart Waste Management System | Startup Pitch</title>
+  <meta name="description" content="EcoReward is a smart waste management system that rewards users with points for proper waste disposal using NFC, RFID & QR technology." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-icon">♻</span>
+        <span class="logo-text">EcoReward</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#solution">Solution</a></li>
+        <li><a href="#how">How It Works</a></li>
+        <li><a href="#business">Business</a></li>
+        <li><a href="#mvp">MVP</a></li>
+        <li><a href="#future">Future</a></li>
+        <li><a href="#booking">Book Now</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Get In Touch</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-glow glow-1"></div>
+    <div class="hero-bg-glow glow-2"></div>
+    <div class="hero-bg-glow glow-3"></div>
+    <div class="particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🌿 Sustainable Innovation · India's Cleanest Future</div>
+      <h1 class="hero-title">
+        Waste Smarter,<br/>
+        <span class="gradient-text">Earn Greener.</span>
+      </h1>
+      <p class="hero-subtitle">
+        EcoReward transforms trash disposal into a rewarding experience — using AI-powered smart bins, NFC taps, RFID cards & QR codes to give citizens real rewards for doing the right thing.
+      </p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-num" data-target="62">0</span><span class="stat-unit">M+</span>
+          <span class="stat-label">Tons waste/year in India</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num" data-target="95">0</span><span class="stat-unit">%</span>
+          <span class="stat-label">Waste improperly disposed</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num" data-target="1000">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Coins per correct disposal</span>
+        </div>
+      </div>
+      <div class="hero-cta-group">
+        <a href="#solution" class="btn-primary">Explore the Solution</a>
+        <a href="#mvp" class="btn-ghost">See the MVP →</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-bin-wrapper">
+        <div class="bin-glow"></div>
+        <img src="smart_bin_hero.png" alt="EcoReward Smart Bin" class="bin-img" onerror="this.style.display='none'; document.getElementById('bin-fallback').style.display='flex'" />
+        <div id="bin-fallback" class="bin-fallback">
+          <div class="bin-3d">
+            <div class="bin-body">
+              <div class="bin-screen">
+                <div class="bin-screen-text">TAP TO EARN</div>
+                <div class="bin-nfc">📲 NFC</div>
+                <div class="bin-coins">🪙 +50 pts</div>
+              </div>
+            </div>
+            <div class="bin-base"></div>
+          </div>
+        </div>
+        <div class="floating-badge badge-1">🪙 +50 pts earned!</div>
+        <div class="floating-badge badge-2">✅ Verified Drop</div>
+        <div class="floating-badge badge-3">♻ Eco Score: 94</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section id="problem" class="section">
+    <div class="container">
+      <div class="section-label">📍 The Problem</div>
+      <h2 class="section-title">India's Waste Crisis is <span class="gradient-text">Real & Urgent</span></h2>
+      <p class="section-desc">Despite growing awareness, waste mismanagement remains one of India's biggest public health and environmental challenges.</p>
+
+      <div class="problem-grid">
+        <div class="problem-card" style="--c: #ff4d4d">
+          <div class="problem-icon">🗑️</div>
+          <h3>Improper Disposal</h3>
+          <p>Over 95% of public waste is dumped in open spaces, drains, and unauthorized zones causing diseases and flooding.</p>
+          <div class="problem-tag">Environmental Hazard</div>
+        </div>
+        <div class="problem-card" style="--c: #ff8c00">
+          <div class="problem-icon">😶</div>
+          <h3>Zero Incentive</h3>
+          <p>Citizens have no motivation to use bins properly. There's no reward for good behavior — so bad habits persist.</p>
+          <div class="problem-tag">Behavioral Gap</div>
+        </div>
+        <div class="problem-card" style="--c: #a855f7">
+          <div class="problem-icon">📊</div>
+          <h3>No Data / Tracking</h3>
+          <p>Municipal bodies have zero real-time visibility into bin fill levels, hotspots, or individual contribution data.</p>
+          <div class="problem-tag">Data Blind Spot</div>
+        </div>
+        <div class="problem-card" style="--c: #0ea5e9">
+          <div class="problem-icon">🏙️</div>
+          <h3>Smart City Gap</h3>
+          <p>India's smart city mission spends crores on infrastructure — yet bins remain analog, disconnected, and ignored.</p>
+          <div class="problem-tag">Infrastructure Lag</div>
+        </div>
+      </div>
+
+      <div class="problem-quote">
+        <div class="quote-icon">💬</div>
+        <blockquote>"India generates over 62 million tonnes of solid waste annually — only 20% is processed. The rest poisons our cities."</blockquote>
+        <cite>— Ministry of Housing & Urban Affairs, 2023</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section id="solution" class="section section-dark">
+    <div class="container">
+      <div class="section-label">💡 The Solution</div>
+      <h2 class="section-title">Introducing <span class="gradient-text">EcoReward</span></h2>
+      <p class="section-desc">A smart waste management ecosystem that gamifies proper disposal using IoT bins, mobile rewards, and real-time data analytics.</p>
+
+      <div class="solution-pillars">
+        <div class="pillar">
+          <div class="pillar-icon">🤖</div>
+          <h3>AI-Powered Smart Bins</h3>
+          <p>Bins equipped with sensors, cameras, and AI verify what's being disposed, detect fill levels, and confirm user identity.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">🪙</div>
+          <h3>Reward Engine</h3>
+          <p>Every verified disposal earns reward coins. Points accumulate in the user's EcoReward wallet — redeemable for real benefits.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">📲</div>
+          <h3>Multi-Modal Access</h3>
+          <p>Users can tap with NFC phone, swipe an RFID card, or scan a QR code — making it accessible to all demographics.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">📡</div>
+          <h3>Real-Time Dashboard</h3>
+          <p>City administrators get live data: bin fill levels, hotspots, user activity, and environmental impact reports.</p>
+        </div>
+      </div>
+
+      <div class="vs-box">
+        <div class="vs-col vs-old">
+          <h4>❌ Old Way</h4>
+          <ul>
+            <li>Basic bins, no tracking</li>
+            <li>No user identity or accountability</li>
+            <li>Zero rewards or motivation</li>
+            <li>Manual garbage collection</li>
+            <li>No data for urban planners</li>
+          </ul>
+        </div>
+        <div class="vs-arrow">VS</div>
+        <div class="vs-col vs-new">
+          <h4>✅ EcoReward Way</h4>
+          <ul>
+            <li>Smart IoT bins with sensors</li>
+            <li>NFC / RFID / QR identification</li>
+            <li>Real reward coins per disposal</li>
+            <li>Auto-alert optimized pickup routes</li>
+            <li>Live analytics dashboard</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="section">
+    <div class="container">
+      <div class="section-label">⚙️ How It Works</div>
+      <h2 class="section-title">6-Step <span class="gradient-text">Reward Flow</span></h2>
+      <p class="section-desc">Simple, seamless, and satisfying — from bin approach to points in wallet in under 10 seconds.</p>
+
+      <div class="steps-timeline">
+        <div class="step" id="step1">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <div class="step-icon">🚶</div>
+            <h3>User Approaches Smart Bin</h3>
+            <p>The bin detects proximity via Bluetooth/IR sensor and wakes up with an animated welcome screen.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" id="step2">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <div class="step-icon">📲</div>
+            <h3>Identity Verification</h3>
+            <p>User taps <strong>NFC-enabled phone</strong>, swipes <strong>RFID card</strong>, or scans their <strong>personal QR code</strong>. Identity confirmed in ≤ 2 sec.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" id="step3">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <div class="step-icon">🚪</div>
+            <h3>Bin Opens Automatically</h3>
+            <p>The servo-actuated lid opens with a chime. The AI camera activates to monitor the deposit in real time.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" id="step4">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <div class="step-icon">🗑️</div>
+            <h3>Waste Disposal & AI Verification</h3>
+            <p>User deposits waste. The AI classifies it (plastic, paper, organic, e-waste) and confirms valid disposal.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" id="step5">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <div class="step-icon">🪙</div>
+            <h3>Reward Points Credited</h3>
+            <p>Within seconds, EcoCoins are credited to the user's wallet. A notification confirms the reward on their phone.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" id="step6">
+          <div class="step-number">06</div>
+          <div class="step-content">
+            <div class="step-icon">🎁</div>
+            <h3>Redeem Rewards</h3>
+            <p>Accumulated coins can be redeemed for metro passes, coupons, UPI cashback, or donated to green NGOs.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coin Economy -->
+      <div class="coin-economy">
+        <h3>🪙 EcoCoin Economy</h3>
+        <div class="coin-grid">
+          <div class="coin-card">
+            <div class="coin-icon">♻️</div>
+            <div class="coin-value">+10 coins</div>
+            <div class="coin-label">Paper / Cardboard</div>
+          </div>
+          <div class="coin-card">
+            <div class="coin-icon">🍶</div>
+            <div class="coin-value">+20 coins</div>
+            <div class="coin-label">Plastic Bottles</div>
+          </div>
+          <div class="coin-card">
+            <div class="coin-icon">🥫</div>
+            <div class="coin-value">+30 coins</div>
+            <div class="coin-label">Metal / Cans</div>
+          </div>
+          <div class="coin-card">
+            <div class="coin-icon">📱</div>
+            <div class="coin-value">+100 coins</div>
+            <div class="coin-label">E-Waste</div>
+          </div>
+        </div>
+        <div class="coin-redeem">
+          <div class="redeem-item">
+            <span>500 coins</span>
+            <span class="redeem-arrow">→</span>
+            <span>₹20 UPI cashback</span>
+          </div>
+          <div class="redeem-item">
+            <span>1000 coins</span>
+            <span class="redeem-arrow">→</span>
+            <span>Free metro ride / coupon</span>
+          </div>
+          <div class="redeem-item">
+            <span>5000 coins</span>
+            <span class="redeem-arrow">→</span>
+            <span>Premium eco badge + ₹200 voucher</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TARGET USERS -->
+  <section id="users" class="section section-dark">
+    <div class="container">
+      <div class="section-label">🎯 Target Users</div>
+      <h2 class="section-title">Who We Serve — <span class="gradient-text">B2B · B2G · B2C</span></h2>
+
+      <div class="user-grid">
+        <div class="user-card b2g">
+          <div class="user-badge">B2G</div>
+          <div class="user-icon">🏛️</div>
+          <h3>Government &amp; Municipal Bodies</h3>
+          <ul>
+            <li>Smart City Mission</li>
+            <li>Municipal Corporations (BBMP, MCGM, etc.)</li>
+            <li>Metro Rail Corporations</li>
+            <li>Railway Stations (Indian Railways)</li>
+            <li>Swachh Bharat Abhiyan Partnerships</li>
+          </ul>
+          <div class="user-value">Value: Real-time waste data, cleaner cities, policy compliance</div>
+        </div>
+        <div class="user-card b2b">
+          <div class="user-badge">B2B</div>
+          <div class="user-icon">🏢</div>
+          <h3>Businesses &amp; Institutions</h3>
+          <ul>
+            <li>Colleges &amp; Universities</li>
+            <li>Apartments &amp; Housing Societies</li>
+            <li>Shopping Malls &amp; Retail Chains</li>
+            <li>Corporate Office Parks</li>
+            <li>Hotels &amp; Hospitality</li>
+          </ul>
+          <div class="user-value">Value: ESG compliance, green certifications, waste analytics</div>
+        </div>
+        <div class="user-card b2c">
+          <div class="user-badge">B2C</div>
+          <div class="user-icon">👤</div>
+          <h3>Individual Citizens</h3>
+          <ul>
+            <li>Daily commuters &amp; metro users</li>
+            <li>Students &amp; college-goers</li>
+            <li>Apartment residents</li>
+            <li>Eco-conscious consumers</li>
+            <li>All income groups via QR (no app needed)</li>
+          </ul>
+          <div class="user-value">Value: Earn real rewards for everyday eco-action</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUSINESS MODEL -->
+  <section id="business" class="section">
+    <div class="container">
+      <div class="section-label">💼 Business Model</div>
+      <h2 class="section-title">Multiple Revenue <span class="gradient-text">Streams</span></h2>
+      <p class="section-desc">EcoReward operates a hybrid monetization model — combining government contracts, SaaS subscriptions, and brand partnerships.</p>
+
+      <div class="revenue-grid">
+        <div class="revenue-card" style="--accent: #22c55e">
+          <div class="revenue-rank">01</div>
+          <div class="rev-icon">🏛️</div>
+          <h3>Government Contracts</h3>
+          <p>Deploy smart bins under Smart City / Swachh Bharat tenders. Revenue via fixed installation + annual AMC.</p>
+          <div class="rev-estimate">₹2–5 Lakh / bin / year</div>
+        </div>
+        <div class="revenue-card" style="--accent: #a855f7">
+          <div class="revenue-rank">02</div>
+          <div class="rev-icon">📊</div>
+          <h3>SaaS Dashboard</h3>
+          <p>Colleges, apartments, and offices subscribe to EcoReward's admin dashboard for waste analytics &amp; reporting.</p>
+          <div class="rev-estimate">₹5,000–₹50,000/month</div>
+        </div>
+        <div class="revenue-card" style="--accent: #f59e0b">
+          <div class="revenue-rank">03</div>
+          <div class="rev-icon">📢</div>
+          <h3>Brand Advertising</h3>
+          <p>Bin screens display brand ads (FMCG, edtech, food brands). Sponsors fund the reward coins — brands get visibility.</p>
+          <div class="rev-estimate">₹10–50K/month per brand</div>
+        </div>
+        <div class="revenue-card" style="--accent: #0ea5e9">
+          <div class="revenue-rank">04</div>
+          <div class="rev-icon">🎟️</div>
+          <h3>Coupon Marketplace</h3>
+          <p>Brands pay EcoReward to list their coupons/vouchers in the reward redemption store. Users redeem, brands win.</p>
+          <div class="rev-estimate">15–20% commission/redemption</div>
+        </div>
+        <div class="revenue-card" style="--accent: #ec4899">
+          <div class="revenue-rank">05</div>
+          <div class="rev-icon">🔌</div>
+          <h3>Hardware Sales / Leasing</h3>
+          <p>Sell or lease smart bins to institutions. Include optional maintenance contracts and IoT sensor upgrades.</p>
+          <div class="rev-estimate">₹30,000–₹1.5L per bin unit</div>
+        </div>
+        <div class="revenue-card" style="--accent: #14b8a6">
+          <div class="revenue-rank">06</div>
+          <div class="rev-icon">📈</div>
+          <h3>Data Insights</h3>
+          <p>Sell anonymized waste pattern data to city planners, research institutions, and sustainability consultants.</p>
+          <div class="rev-estimate">₹1–5 Lakh per report</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MVP -->
+  <section id="mvp" class="section section-dark">
+    <div class="container">
+      <div class="section-label">🚀 MVP</div>
+      <h2 class="section-title">Minimum Viable <span class="gradient-text">Product</span></h2>
+      <p class="section-desc">A lean, functional prototype deployable in 60–90 days at a single location.</p>
+
+      <div class="mvp-layout">
+        <div class="mvp-hardware">
+          <h3>🔧 Hardware Stack</h3>
+          <ul class="mvp-list">
+            <li><span class="mvp-check">✓</span> Raspberry Pi 4 / Arduino controller</li>
+            <li><span class="mvp-check">✓</span> NFC reader module (RC522)</li>
+            <li><span class="mvp-check">✓</span> QR code scanner (USB/camera)</li>
+            <li><span class="mvp-check">✓</span> RFID card reader</li>
+            <li><span class="mvp-check">✓</span> 7" touchscreen LCD display</li>
+            <li><span class="mvp-check">✓</span> Servo motor for lid control</li>
+            <li><span class="mvp-check">✓</span> Ultrasonic fill-level sensor</li>
+            <li><span class="mvp-check">✓</span> Pi camera for waste verification</li>
+            <li><span class="mvp-check">✓</span> 4G/Wi-Fi connectivity module</li>
+          </ul>
+        </div>
+
+        <div class="mvp-software">
+          <h3>💻 Software Stack</h3>
+          <ul class="mvp-list">
+            <li><span class="mvp-check">✓</span> Mobile App (Flutter – Android + iOS)</li>
+            <li><span class="mvp-check">✓</span> Web Admin Dashboard (React + Node.js)</li>
+            <li><span class="mvp-check">✓</span> Backend API (Node.js / FastAPI)</li>
+            <li><span class="mvp-check">✓</span> Database (PostgreSQL + Redis cache)</li>
+            <li><span class="mvp-check">✓</span> AI waste classifier (TensorFlow Lite)</li>
+            <li><span class="mvp-check">✓</span> Cloud hosting (AWS / Azure)</li>
+            <li><span class="mvp-check">✓</span> UPI payment integration (Razorpay)</li>
+            <li><span class="mvp-check">✓</span> SMS alerts (Twilio / MSG91)</li>
+          </ul>
+        </div>
+
+        <div class="mvp-roadmap">
+          <h3>📅 3-Month Roadmap</h3>
+          <div class="roadmap-item">
+            <div class="roadmap-month">Month 1</div>
+            <div class="roadmap-tasks">
+              <span class="roadmap-tag">Hardware prototype</span>
+              <span class="roadmap-tag">NFC + QR setup</span>
+              <span class="roadmap-tag">Bin mechanism</span>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <div class="roadmap-month">Month 2</div>
+            <div class="roadmap-tasks">
+              <span class="roadmap-tag">Mobile app (basic)</span>
+              <span class="roadmap-tag">Reward wallet</span>
+              <span class="roadmap-tag">Admin panel</span>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <div class="roadmap-month">Month 3</div>
+            <div class="roadmap-tasks">
+              <span class="roadmap-tag">Pilot deployment</span>
+              <span class="roadmap-tag">AI testing</span>
+              <span class="roadmap-tag">Data collection</span>
+            </div>
+          </div>
+
+          <div class="mvp-budget">
+            <div class="budget-title">💰 MVP Budget Estimate</div>
+            <div class="budget-row"><span>Hardware (1 bin)</span><span>₹35,000</span></div>
+            <div class="budget-row"><span>Software development</span><span>₹80,000</span></div>
+            <div class="budget-row"><span>Cloud infrastructure</span><span>₹15,000</span></div>
+            <div class="budget-row"><span>Testing &amp; misc</span><span>₹20,000</span></div>
+            <div class="budget-row total"><span>Total MVP Cost</span><span>~₹1.5 Lakhs</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pilot-sites">
+        <h3>📍 Recommended Pilot Sites</h3>
+        <div class="sites-grid">
+          <div class="site-pill">🚇 Metro Station</div>
+          <div class="site-pill">🎓 Engineering College</div>
+          <div class="site-pill">🏠 Apartment Complex</div>
+          <div class="site-pill">🚂 Railway Station</div>
+          <div class="site-pill">🏬 Shopping Mall</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section id="benefits" class="section">
+    <div class="container">
+      <div class="section-label">🌟 Benefits</div>
+      <h2 class="section-title">Triple-Bottom-Line <span class="gradient-text">Impact</span></h2>
+
+      <div class="benefit-tabs">
+        <button class="tab-btn active" data-tab="env" id="tab-env">🌿 Environmental</button>
+        <button class="tab-btn" data-tab="soc" id="tab-soc">👥 Social</button>
+        <button class="tab-btn" data-tab="eco" id="tab-eco">💰 Economic</button>
+      </div>
+
+      <div class="tab-content active" id="panel-env">
+        <div class="benefit-grid">
+          <div class="benefit-item"><div class="benefit-num">40%</div><div class="benefit-desc">Reduction in open waste dumping in pilot zones</div></div>
+          <div class="benefit-item"><div class="benefit-num">3x</div><div class="benefit-desc">Increase in recyclable material recovery rate</div></div>
+          <div class="benefit-item"><div class="benefit-num">CO₂</div><div class="benefit-desc">Measurable carbon footprint reduction reported</div></div>
+          <div class="benefit-item"><div class="benefit-num">♻️</div><div class="benefit-desc">Enables circular economy by sorting at source</div></div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="panel-soc">
+        <div class="benefit-grid">
+          <div class="benefit-item"><div class="benefit-num">👨‍👩‍👧</div><div class="benefit-desc">Builds civic responsibility across all age groups</div></div>
+          <div class="benefit-item"><div class="benefit-num">🧒</div><div class="benefit-desc">Educates children on waste segregation through gamification</div></div>
+          <div class="benefit-item"><div class="benefit-num">✅</div><div class="benefit-desc">Empowers low-income users with real monetary rewards</div></div>
+          <div class="benefit-item"><div class="benefit-num">🏙️</div><div class="benefit-desc">Cleaner public spaces — reduced disease, flooding risk</div></div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="panel-eco">
+        <div class="benefit-grid">
+          <div class="benefit-item"><div class="benefit-num">💼</div><div class="benefit-desc">Job creation in smart bin servicing & data operations</div></div>
+          <div class="benefit-item"><div class="benefit-num">📉</div><div class="benefit-desc">Municipalities save on cleanup & landfill costs</div></div>
+          <div class="benefit-item"><div class="benefit-num">🏆</div><div class="benefit-desc">Green brand image boost for adopting businesses</div></div>
+          <div class="benefit-item"><div class="benefit-num">🌐</div><div class="benefit-desc">Scalable from 1 bin to 10,000+ nationally</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUTURE SCOPE -->
+  <section id="future" class="section section-dark">
+    <div class="container">
+      <div class="section-label">🔭 Future Scope</div>
+      <h2 class="section-title">What's <span class="gradient-text">Next for EcoReward</span></h2>
+
+      <div class="future-grid">
+        <div class="future-card" style="--n: 1">
+          <div class="future-phase">Phase 2</div>
+          <div class="future-icon">🤖</div>
+          <h3>AI Waste Segregation</h3>
+          <p>Deep learning model to auto-classify waste type and detect contamination — enabling smarter recycling decisions.</p>
+        </div>
+        <div class="future-card" style="--n: 2">
+          <div class="future-phase">Phase 2</div>
+          <div class="future-icon">🗺️</div>
+          <h3>City-Wide Bin Network</h3>
+          <p>Connect 1000+ bins across a city to form a live waste intelligence grid — enabling predictive collection routing.</p>
+        </div>
+        <div class="future-card" style="--n: 3">
+          <div class="future-phase">Phase 3</div>
+          <div class="future-icon">⛓️</div>
+          <h3>Blockchain Eco Credits</h3>
+          <p>Issue verifiable green credits on blockchain — tradeable as carbon offsets for corporations' ESG commitments.</p>
+        </div>
+        <div class="future-card" style="--n: 4">
+          <div class="future-phase">Phase 3</div>
+          <div class="future-icon">🏪</div>
+          <h3>EcoReward Marketplace</h3>
+          <p>A full-featured app marketplace where brands list offers, users browse deals, and coins flow like a mini-economy.</p>
+        </div>
+        <div class="future-card" style="--n: 5">
+          <div class="future-phase">Phase 4</div>
+          <div class="future-icon">🌍</div>
+          <h3>Global Expansion</h3>
+          <p>Replicate the model in Southeast Asia, Africa, and MENA — regions with rapid urbanization and waste challenges.</p>
+        </div>
+        <div class="future-card" style="--n: 6">
+          <div class="future-phase">Phase 4</div>
+          <div class="future-icon">🚛</div>
+          <h3>Smart Garbage Trucks</h3>
+          <p>AI-optimized collection routes based on real-time fill data — reducing fuel, time, and operational cost by 30%.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section id="contact" class="section hero-gradient">
+    <div class="container text-center">
+      <div class="section-label">📬 Get In Touch</div>
+      <h2 class="section-title" style="color:#fff">Ready to Build a <span style="color:#4ade80">Cleaner India</span>?</h2>
+      <p class="section-desc" style="color:rgba(255,255,255,0.8)">Partner with EcoReward. Whether you're a city body, investor, college, or brand — let's make waste work for everyone.</p>
+      <div class="contact-cards">
+        <div class="contact-card">
+          <div class="contact-icon">🤝</div>
+          <h4>Investors & VCs</h4>
+          <p>Seed round open. Join us in building India's greenest startup.</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">🏛️</div>
+          <h4>Government Partners</h4>
+          <p>MoU &amp; pilot program proposals available for municipalities.</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">🎓</div>
+          <h4>Colleges &amp; Institutions</h4>
+          <p>Free pilot for first 3 institutions. Apply now to go green.</p>
+        </div>
+      </div>
+      <a href="mailto:hello@ecoreward.in" class="btn-primary btn-large">📧 hello@ecoreward.in</a>
+    </div>
+  </section>
+
+  <!-- BOOKING SECTION -->
+  <section id="booking" class="section">
+    <div class="container">
+      <div class="section-label">📋 Book / Register</div>
+      <h2 class="section-title">Join <span class="gradient-text">EcoReward Now</span></h2>
+      <p class="section-desc">Partner with us, register for a pilot, request our pitch deck, or connect as an investor. Our team will reach you within 24 hours.</p>
+
+      <div class="booking-layout">
+        <!-- LEFT: Type Cards -->
+        <div class="booking-types">
+          <h3>Select Your Interest</h3>
+          <div class="btype-grid">
+            <div class="btype-card active" data-type="Partner" id="btype-partner">
+              <span class="btype-icon">🤝</span>
+              <span class="btype-label">Partner</span>
+              <span class="btype-desc">Business / Brand / NGO</span>
+            </div>
+            <div class="btype-card" data-type="Pilot Programme" id="btype-pilot">
+              <span class="btype-icon">🏫</span>
+              <span class="btype-label">Pilot Programme</span>
+              <span class="btype-desc">College / Apartment / Office</span>
+            </div>
+            <div class="btype-card" data-type="Request Deck" id="btype-deck">
+              <span class="btype-icon">📊</span>
+              <span class="btype-label">Request Deck</span>
+              <span class="btype-desc">Get our full pitch deck</span>
+            </div>
+            <div class="btype-card" data-type="Investor" id="btype-investor">
+              <span class="btype-icon">💼</span>
+              <span class="btype-label">Investor</span>
+              <span class="btype-desc">VC / Angel / HNI</span>
+            </div>
+          </div>
+
+          <div class="booking-trust">
+            <div class="trust-item">✅ WhatsApp confirmation sent instantly</div>
+            <div class="trust-item">📞 Team calls within 24 hours</div>
+            <div class="trust-item">🔒 Your data is 100% secure</div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Form -->
+        <div class="booking-form-wrap">
+          <form id="bookingForm" class="booking-form" novalidate>
+            <input type="hidden" id="bookingType" name="bookingType" value="Partner" />
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="userName">Full Name *</label>
+                <input type="text" id="userName" name="userName" placeholder="e.g. Rahul Sharma" required />
+                <span class="form-error" id="err-name"></span>
+              </div>
+              <div class="form-group">
+                <label for="userPhone">WhatsApp Number *</label>
+                <div class="phone-input">
+                  <span class="phone-prefix">+91</span>
+                  <input type="tel" id="userPhone" name="userPhone" placeholder="9XXXXXXXXX" maxlength="10" required />
+                </div>
+                <span class="form-error" id="err-phone"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="userEmail">Email Address *</label>
+                <input type="email" id="userEmail" name="userEmail" placeholder="you@organisation.com" required />
+                <span class="form-error" id="err-email"></span>
+              </div>
+              <div class="form-group">
+                <label for="orgName">Organisation Name *</label>
+                <input type="text" id="orgName" name="orgName" placeholder="e.g. ABC College / XYZ Corp" required />
+                <span class="form-error" id="err-org"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="userCity">City / Location *</label>
+                <input type="text" id="userCity" name="userCity" placeholder="e.g. Bengaluru" required />
+                <span class="form-error" id="err-city"></span>
+              </div>
+              <div class="form-group">
+                <label for="preferredDate">Preferred Date</label>
+                <input type="date" id="preferredDate" name="preferredDate" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="userMessage">Additional Message (optional)</label>
+              <textarea id="userMessage" name="userMessage" rows="3" placeholder="Tell us more about your requirement..."></textarea>
+            </div>
+
+            <div class="form-consent">
+              <input type="checkbox" id="consentCheck" required />
+              <label for="consentCheck">I agree to receive WhatsApp notifications from EcoReward regarding this booking.</label>
+            </div>
+            <span class="form-error" id="err-consent"></span>
+
+            <button type="submit" class="form-submit" id="submitBooking">
+              <span class="submit-text">📲 Submit &amp; Get WhatsApp Confirmation</span>
+              <span class="submit-loader" style="display:none">⏳ Sending...</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUCCESS MODAL -->
+  <div id="successModal" class="modal-overlay" style="display:none">
+    <div class="modal-box">
+      <div class="modal-icon">🎉</div>
+      <h3>Booking Confirmed!</h3>
+      <p>Your booking <strong id="modalBookingId">#ECO-0000</strong> has been received.</p>
+      <p class="modal-sub">A WhatsApp confirmation has been sent to your number. Our team will reach you within 24 hours.</p>
+      <div class="modal-details" id="modalDetails"></div>
+      <button class="modal-close btn-primary" id="closeModal">✅ Close</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-icon">♻</span>
+        <span class="logo-text">EcoReward</span>
+      </div>
+      <p class="footer-tagline">Waste Smarter. Earn Greener. Live Better.</p>
+      <p class="footer-copy">© 2026 EcoReward Technologies Pvt. Ltd. · Made with 💚 for a cleaner India</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
